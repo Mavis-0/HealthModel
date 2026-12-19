@@ -1,0 +1,261 @@
+{
+  "dataset": "GSE99791",
+  "n_samples": 36,
+  "n_genes": 3000,
+  "n_reg": 200,
+  "n_target": 3000,
+  "best_val_mse": 0.1116,
+  "test_mse": 0.1083,
+  "train_history": [
+    {
+      "epoch": 1,
+      "train_mse": 0.9189,
+      "val_mse": 0.5713
+    },
+    {
+      "epoch": 2,
+      "train_mse": 0.6517,
+      "val_mse": 0.4321
+    },
+    {
+      "epoch": 3,
+      "train_mse": 0.4858,
+      "val_mse": 0.3462
+    },
+    {
+      "epoch": 4,
+      "train_mse": 0.3817,
+      "val_mse": 0.2916
+    },
+    {
+      "epoch": 5,
+      "train_mse": 0.3134,
+      "val_mse": 0.2546
+    },
+    {
+      "epoch": 6,
+      "train_mse": 0.2705,
+      "val_mse": 0.2263
+    },
+    {
+      "epoch": 7,
+      "train_mse": 0.232,
+      "val_mse": 0.206
+    },
+    {
+      "epoch": 8,
+      "train_mse": 0.1963,
+      "val_mse": 0.1906
+    },
+    {
+      "epoch": 9,
+      "train_mse": 0.1769,
+      "val_mse": 0.1786
+    },
+    {
+      "epoch": 10,
+      "train_mse": 0.1698,
+      "val_mse": 0.1676
+    },
+    {
+      "epoch": 11,
+      "train_mse": 0.1556,
+      "val_mse": 0.1604
+    },
+    {
+      "epoch": 12,
+      "train_mse": 0.1401,
+      "val_mse": 0.1546
+    },
+    {
+      "epoch": 13,
+      "train_mse": 0.1363,
+      "val_mse": 0.1497
+    },
+    {
+      "epoch": 14,
+      "train_mse": 0.1324,
+      "val_mse": 0.1474
+    },
+    {
+      "epoch": 15,
+      "train_mse": 0.1234,
+      "val_mse": 0.1456
+    },
+    {
+      "epoch": 16,
+      "train_mse": 0.1227,
+      "val_mse": 0.142
+    },
+    {
+      "epoch": 17,
+      "train_mse": 0.1182,
+      "val_mse": 0.1389
+    },
+    {
+      "epoch": 18,
+      "train_mse": 0.1165,
+      "val_mse": 0.1368
+    },
+    {
+      "epoch": 19,
+      "train_mse": 0.1147,
+      "val_mse": 0.1364
+    },
+    {
+      "epoch": 20,
+      "train_mse": 0.1124,
+      "val_mse": 0.1355
+    },
+    {
+      "epoch": 21,
+      "train_mse": 0.1062,
+      "val_mse": 0.1345
+    },
+    {
+      "epoch": 22,
+      "train_mse": 0.1059,
+      "val_mse": 0.1317
+    },
+    {
+      "epoch": 23,
+      "train_mse": 0.1017,
+      "val_mse": 0.1296
+    },
+    {
+      "epoch": 24,
+      "train_mse": 0.0993,
+      "val_mse": 0.1287
+    },
+    {
+      "epoch": 25,
+      "train_mse": 0.1,
+      "val_mse": 0.1299
+    },
+    {
+      "epoch": 26,
+      "train_mse": 0.096,
+      "val_mse": 0.129
+    },
+    {
+      "epoch": 27,
+      "train_mse": 0.0933,
+      "val_mse": 0.1269
+    },
+    {
+      "epoch": 28,
+      "train_mse": 0.094,
+      "val_mse": 0.1252
+    },
+    {
+      "epoch": 29,
+      "train_mse": 0.0971,
+      "val_mse": 0.1252
+    },
+    {
+      "epoch": 30,
+      "train_mse": 0.089,
+      "val_mse": 0.1249
+    },
+    {
+      "epoch": 31,
+      "train_mse": 0.0919,
+      "val_mse": 0.1235
+    },
+    {
+      "epoch": 32,
+      "train_mse": 0.0878,
+      "val_mse": 0.1226
+    },
+    {
+      "epoch": 33,
+      "train_mse": 0.0912,
+      "val_mse": 0.1231
+    },
+    {
+      "epoch": 34,
+      "train_mse": 0.0915,
+      "val_mse": 0.121
+    },
+    {
+      "epoch": 35,
+      "train_mse": 0.0883,
+      "val_mse": 0.1196
+    },
+    {
+      "epoch": 36,
+      "train_mse": 0.0866,
+      "val_mse": 0.1195
+    },
+    {
+      "epoch": 37,
+      "train_mse": 0.0887,
+      "val_mse": 0.1178
+    },
+    {
+      "epoch": 38,
+      "train_mse": 0.087,
+      "val_mse": 0.1164
+    },
+    {
+      "epoch": 39,
+      "train_mse": 0.0808,
+      "val_mse": 0.1183
+    },
+    {
+      "epoch": 40,
+      "train_mse": 0.0804,
+      "val_mse": 0.1172
+    },
+    {
+      "epoch": 41,
+      "train_mse": 0.084,
+      "val_mse": 0.1182
+    },
+    {
+      "epoch": 42,
+      "train_mse": 0.0821,
+      "val_mse": 0.1173
+    },
+    {
+      "epoch": 43,
+      "train_mse": 0.0816,
+      "val_mse": 0.1167
+    },
+    {
+      "epoch": 44,
+      "train_mse": 0.0836,
+      "val_mse": 0.1159
+    },
+    {
+      "epoch": 45,
+      "train_mse": 0.081,
+      "val_mse": 0.1158
+    },
+    {
+      "epoch": 46,
+      "train_mse": 0.0742,
+      "val_mse": 0.1148
+    },
+    {
+      "epoch": 47,
+      "train_mse": 0.0791,
+      "val_mse": 0.1141
+    },
+    {
+      "epoch": 48,
+      "train_mse": 0.0776,
+      "val_mse": 0.1121
+    },
+    {
+      "epoch": 49,
+      "train_mse": 0.0752,
+      "val_mse": 0.1126
+    },
+    {
+      "epoch": 50,
+      "train_mse": 0.0772,
+      "val_mse": 0.1116
+    }
+  ]
+}

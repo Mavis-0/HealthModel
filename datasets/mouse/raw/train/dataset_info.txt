@@ -1,0 +1,7 @@
+split: train
+gse_id: GSE99791
+source: Mouse BodyMap (FPKM)
+description: Primary training cohort for mouse HealthModel
+download: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE99791
+files:
+  - expression_matrix.txt.gz  (place FPKM here, tab-separated gzip)

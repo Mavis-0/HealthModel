@@ -1,0 +1,7 @@
+split: test_2
+gse_id: GSE65764
+source: Mouse external test set 2
+description: Independent test cohort 2
+download: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65764
+files:
+  - expression_matrix.txt.gz
