@@ -13,8 +13,8 @@ from sklearn.neighbors import KNeighborsClassifier
 from sklearn.preprocessing import LabelEncoder, StandardScaler
 from sklearn.svm import SVC
 
-OPENML_DATA_ID = 1459
-OPENML_DATA_NAME = "colon"
+OPENML_DATA_ID = 45087  # "Colon" (Alon et al. 1999): 62 samples x 2000 genes
+OPENML_DATA_NAME = "Colon"
 OPENML_DATA_VERSION = 1
 CSV_MIRROR_URLS = [
     "https://mldata-static.ml.tu-berlin.de/repository/data/download/csv/colon-cancer-kent-ridge/",
